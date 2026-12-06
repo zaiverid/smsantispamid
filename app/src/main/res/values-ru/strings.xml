@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Identity -->
+    <string name="app_name">SMSANTISPAMID</string>
+    <string name="tagline">Блокируйте спам-СМС. Спокойствие без помех.</string>
+    <string name="version">Версия 1.0 Бета</string>
+    <string name="download_url">https://smsantispamid.web.id</string>
+
+    <!-- Navigation & Tabs -->
+    <string name="tab_inbox">Входящие</string>
+    <string name="tab_spam">Спам</string>
+    <string name="tab_masking">Маскировка</string>
+    <string name="tab_rules">Правила</string>
+    <string name="rules_title">Правила и белый список</string>
+    <string name="spam_log">Журнал спама</string>
+    <string name="settings">Настройки</string>
+    <string name="compose_sms">Новое СМС</string>
+    <string name="language">Язык</string>
+    <string name="about">О приложении</string>
+    <string name="privacy_policy">Политика конфиденциальности</string>
+
+    <!-- Status Banners & Stats -->
+    <string name="stats_summary_format">Сегодня: %1$d | Неделя: %2$d | Месяц: %3$d</string>
+    <string name="banner_not_default_sms">SMSANTISPAMID не выбран приложением СМС по умолчанию. Режим резервной фильтрации ограничен.</string>
+    <string name="banner_set_default_action">Выбрать</string>
+    <string name="banner_masking_warning">Обнаружена возможная подмена СМС или фишинг</string>
+    <string name="view_details">Подробнее</string>
+    <string name="status_safe">Безопасно</string>
+    <string name="status_spam">Спам</string>
+    <string name="status_masking">Риск подмены</string>
+    <string name="status_official">Официальный</string>
+    <string name="status_suspicious">Подозрительный</string>
+    <string name="status_unknown">Неизвестно</string>
+    <string name="spam_score_format">Оценка спама: %1$d/100</string>
+    <string name="masking_score_format">Риск подмены: %1$d/100</string>
+
+    <!-- Empty States -->
+    <string name="empty_inbox">Обычных сообщений пока нет. Безопасные СМС появятся здесь.</string>
+    <string name="empty_spam">Заблокированных спам-сообщений нет.</string>
+    <string name="empty_masking">Угроз подмены СМС не обнаружено.</string>
+    <string name="empty_rules">Правила блокировки не заданы. Нажмите +, чтобы добавить.</string>
+    <string name="empty_whitelist">Белый список пока пуст.</string>
+    <string name="empty_tracker_log">История IP-проверок пока пуста.</string>
+
+    <!-- Actions -->
+    <string name="add_rule">Добавить правило</string>
+    <string name="whitelist">Белый список</string>
+    <string name="report_spam">Сообщить о спаме</string>
+    <string name="not_spam">Не спам</string>
+    <string name="restore">Восстановить</string>
+    <string name="delete_permanently">Удалить навсегда</string>
+    <string name="block_sender">Заблокировать</string>
+    <string name="mark_safe">Отметить безопасным</string>
+    <string name="send">Отправить</string>
+    <string name="cancel">Отмена</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="enable">Включить</string>
+    <string name="scan_now">Проверить сейчас</string>
+    <string name="load_demo_data">Загрузить тестовые СМС</string>
+    <string name="demo_data_loaded">Загружены тестовые сообщения для входящих, спама и маскировки.</string>
+
+    <!-- Rule Types & Dialogs -->
+    <string name="block_number">Блокировать номер</string>
+    <string name="block_prefix">Блокировать префикс</string>
+    <string name="block_keyword">Блокировать слово</string>
+    <string name="block_regex">Блокировать Regex</string>
+    <string name="whitelist_number">Номер в белый список</string>
+    <string name="whitelist_domain">Домен банка в белый список</string>
+    <string name="rule_pattern_hint">Шаблон (напр. +7900*, акция, ^ПРИЗ.*)</string>
+    <string name="rule_note_hint">Заметка (необязательно)</string>
+    <string name="rule_added">Правило сохранено.</string>
+    <string name="rule_invalid_regex">Некорректное регулярное выражение.</string>
+    <string name="whitelist_added">Добавлено в белый список.</string>
+    <string name="block_unknown_all">Блокировать все неизвестные номера</string>
+    <string name="block_unknown_all_desc">Строгий режим: блокировать всех, кого нет в контактах или белом списке.</string>
+
+    <!-- Default Seeded Rules -->
+    <string name="default_rule_promo">акция</string>
+    <string name="default_rule_lottery">розыгрыш</string>
+    <string name="default_rule_win">выигрыш</string>
+    <string name="default_rule_fake_otp">подтвердите пин</string>
+
+    <!-- Onboarding & Permissions -->
+    <string name="onboarding_title">Добро пожаловать в SMSANTISPAMID</string>
+    <string name="onboarding_desc">Защитите входящие сообщения локальным ИИ-фильтром спама, правилами блокировки и проверкой ссылок. Содержимое СМС не покидает ваше устройство.</string>
+    <string name="set_default_sms">Сделать приложением СМС по умолчанию</string>
+    <string name="set_default_sms_desc">Требуется системой Android для автоматической фильтрации и блокировки спама.</string>
+    <string name="default_sms_active">Приложение СМС по умолчанию активно</string>
+    <string name="grant_permissions">Разрешить доступ к СМС и уведомлениям</string>
+    <string name="permissions_granted">Необходимые разрешения предоставлены</string>
+    <string name="permissions_denied_fallback">Доступ к СМС отклонён. Некоторые функции фильтрации недоступны.</string>
+    <string name="onboarding_ip_tracker_title">Включить фоновый IP-трекер</string>
+    <string name="onboarding_ip_tracker_desc">Извлекает подозрительные ссылки из СМС и проверяет их DNS/IP через DoH и локальный GeoIP для выявления подмены банков. Запрашиваются только домены.</string>
+    <string name="continue_to_app">Продолжить</string>
+    <string name="skip_for_now">Ограниченный режим</string>
+
+    <!-- Compose SMS -->
+    <string name="recipient_hint">Номер получателя</string>
+    <string name="message_hint">Текст СМС</string>
+    <string name="sms_sent_success">СМС отправлено, получатель добавлен в белый список.</string>
+    <string name="sms_send_failed">Ошибка отправки СМС: %1$s</string>
+    <string name="invalid_recipient">Введите корректный номер телефона.</string>
+
+    <!-- Settings -->
+    <string name="threshold_spam">Порог ИИ-фильтра спама</string>
+    <string name="threshold_value_format">Порог: %1$d / 100</string>
+    <string name="auto_delete_log">Автоочистка журнала спама</string>
+    <string name="auto_delete_7">7 дней</string>
+    <string name="auto_delete_30">30 дней</string>
+    <string name="auto_delete_90">90 дней</string>
+    <string name="auto_delete_never">Никогда</string>
+    <string name="notification_spam">Уведомления о спаме</string>
+    <string name="notif_off">Выключены</string>
+    <string name="notif_silent">Без звука</string>
+    <string name="notif_normal">Обычные</string>
+    <string name="ip_tracker">Фоновый IP-трекер</string>
+    <string name="ip_tracker_desc">Периодически проверять ссылки в СМС для выявления поддельных банков.</string>
+    <string name="ip_tracker_enable">Включить IP-трекер</string>
+    <string name="ip_tracker_log">История IP-проверок</string>
+    <string name="ip_tracker_alert">Оповещение о подозрительной ссылке</string>
+    <string name="scan_interval">Интервал фоновой проверки</string>
+    <string name="interval_6h">Каждые 6 часов</string>
+    <string name="interval_12h">Каждые 12 часов</string>
+    <string name="interval_24h">Каждые 24 часа</string>
+    <string name="dns_resolver">DNS-резолвер</string>
+    <string name="dns_cloudflare">Cloudflare DoH (1.1.1.1)</string>
+    <string name="dns_google">Google DoH (8.8.8.8)</string>
+    <string name="dns_offline">Только оффлайн GeoIP и кэш</string>
+    <string name="export_log_csv">Экспорт журнала (CSV)</string>
+    <string name="backup_rules_json">Резервная копия правил (JSON)</string>
+    <string name="export_success">Файл экспорта готов.</string>
+    <string name="export_empty">Нет данных для экспорта.</string>
+    <string name="setup_guide">Инструкция: СМС по умолчанию</string>
+    <string name="privacy_policy_body">SMSANTISPAMID обрабатывает все СМС, ИИ-классификацию и GeoIP локально на устройстве. В приложении нет аналитики и облачной синхронизации. При включённом IP-трекере через DNS-over-HTTPS отправляются только имена доменов.</string>
+
+    <!-- Language Screen -->
+    <string name="language_select_title">Выберите язык приложения</string>
+    <string name="lang_english">English</string>
+    <string name="lang_indonesian">Bahasa Indonesia</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_malay">Bahasa Melayu</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="language_restart_hint">Язык обновляется мгновенно во всём приложении.</string>
+
+    <!-- IP Tracker & Masking Analysis -->
+    <string name="masking_analysis_title">Анализ маскировки СМС</string>
+    <string name="masking_detected">Обнаружена возможная маскировка СМС</string>
+    <string name="card_sender_info">Данные отправителя</string>
+    <string name="card_urls_found">Найденные ссылки</string>
+    <string name="card_ip_analysis">Анализ IP и GeoIP</string>
+    <string name="card_detection_reasons">Причины обнаружения</string>
+    <string name="sender_address_label">Отправитель: %1$s</string>
+    <string name="timestamp_label">Получено: %1$s</string>
+    <string name="suspicious_link_warning">Подозрительная ссылка: %1$s</string>
+    <string name="sender_ip">IP-адрес: %1$s</string>
+    <string name="sender_region">Регион: %1$s</string>
+    <string name="sender_isp">Провайдер / ASN: %1$s</string>
+    <string name="domain_label">Домен: %1$s</string>
+    <string name="lookup_source_label">Источник: %1$s</string>
+    <string name="no_urls_found">Ссылки в сообщении не найдены.</string>
+    <string name="ip_lookup_pending">Ожидание DNS/GeoIP или нет записи в локальном кэше.</string>
+    <string name="heuristic_disclaimer">Примечание: IP-трекер проверяет IP доменов из ссылок в СМС, а не IP оператора SS7. Это эвристическая проверка, а не криминалистическое доказательство.</string>
+    <string name="report_recorded">Отмечено как спам, отправитель заблокирован.</string>
+    <string name="marked_safe_msg">Сообщение восстановлено, отправитель отмечен как безопасный.</string>
+
+    <!-- Masking Explainable Reasons -->
+    <string name="reason_impersonates_brand">Отправитель представляется как «%1$s», но номер (%2$s) не является официальным коротким номером.</string>
+    <string name="reason_unofficial_domain">Ссылка ведёт на «%1$s» вместо официального домена (%2$s).</string>
+    <string name="reason_requests_otp_pin">Сообщение запрашивает код OTP, ПИН или подтверждение данных.</string>
+    <string name="reason_suspicious_vps_ip">IP сервера (%1$s) принадлежит хостингу/VPS (%2$s, %3$s), а не сети банка.</string>
+    <string name="reason_url_shortener">Используется сокращатель ссылок (%1$s) для скрытия адреса.</string>
+
+    <!-- Notifications -->
+    <string name="channel_normal_name">Обычные СМС</string>
+    <string name="channel_spam_name">Заблокированный спам (без звука)</string>
+    <string name="channel_masking_name">Предупреждения о маскировке СМС</string>
+    <string name="notif_spam_blocked_title">Заблокирован спам от %1$s</string>
+    <string name="notif_masking_title">Угроза подмены СМС: %1$s</string>
+    <string name="notif_masking_body">Ссылка (%1$s) ведёт на %2$s. Нажмите для подробностей.</string>
+    <string name="notif_daily_summary">Заблокировано спама: %1$d, угроз маскировки: %2$d</string>
+    <string name="notif_worker_alert_title">Предупреждение IP-трекера</string>
+    <string name="notif_worker_alert_body">Найдено %1$d подозрительных доменов на хостинг-IP.</string>
+
+    <!-- Misc -->
+    <string name="restored_toast">Сообщение восстановлено во Входящие.</string>
+    <string name="deleted_toast">Сообщение удалено навсегда.</string>
+    <string name="blocked_toast">Отправитель заблокирован.</string>
+    <string name="filter_reason_rule">Заблокировано правилом: %1$s</string>
+    <string name="filter_reason_unknown">Заблокировано: неизвестный номер</string>
+    <string name="filter_reason_ai">Заблокировано локальным ИИ (оценка %1$d)</string>
+    <string name="filter_reason_whitelist">Разрешено белым списком</string>
+    <string name="reason_raw_ip_url">Ссылка использует прямой IP-адрес (%1$s) вместо официального домена.</string>
+    <string name="reason_punycode_homograph">Обнаружен поддельный Punycode-домен (%1$s).</string>
+    <string name="reason_high_risk_tld">Домен (%1$s) использует зону TLD повышенного риска.</string>
+    <string name="search_hint">Поиск отправителя или текста…</string>
+    <string name="restore_rules_json">Восстановить правила (JSON)</string>
+    <string name="restore_rules_success">Восстановлено правил: %1$d, белый список: %2$d.</string>
+    <string name="restore_rules_failed">Некорректный файл резервной копии JSON.</string>
+    <string name="sync_complete">Входящие синхронизированы (%1$d новых).</string>
+    <string name="clear_all">Очистить всё</string>
+    <string name="cleared_toast">История очищена.</string>
+    <string name="copy_otp_format">Копировать OTP: %1$s</string>
+    <string name="otp_copied_toast">Код OTP скопирован в буфер обмена.</string>
+</resources>

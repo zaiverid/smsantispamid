@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Identity -->
+    <string name="app_name">SMSANTISPAMID</string>
+    <string name="tagline">احظر رسائل البريد المزعج. هدوء بلا إزعاج.</string>
+    <string name="version">الإصدار 1.0 بيتا</string>
+    <string name="download_url">https://smsantispamid.web.id</string>
+
+    <!-- Navigation & Tabs -->
+    <string name="tab_inbox">الوارد</string>
+    <string name="tab_spam">المزعج</string>
+    <string name="tab_masking">الانتحال</string>
+    <string name="tab_rules">القواعد</string>
+    <string name="rules_title">القواعد والقائمة البيضاء</string>
+    <string name="spam_log">سجل الرسائل المزعجة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="compose_sms">رسالة جديدة</string>
+    <string name="language">اللغة</string>
+    <string name="about">حول التطبيق</string>
+    <string name="privacy_policy">سياسة الخصوصية</string>
+
+    <!-- Status Banners & Stats -->
+    <string name="stats_summary_format">اليوم: %1$d | الأسبوع: %2$d | الشهر: %3$d</string>
+    <string name="banner_not_default_sms">تطبيق SMSANTISPAMID ليس تطبيق الرسائل الافتراضي. وضع التصفية الاحتياطي محدود.</string>
+    <string name="banner_set_default_action">تعيين كافتراضي</string>
+    <string name="banner_masking_warning">تم اكتشاف انتحال محتمل لرسائل SMS أو تصيد احتيالي</string>
+    <string name="view_details">عرض التفاصيل</string>
+    <string name="status_safe">آمن</string>
+    <string name="status_spam">مزعج</string>
+    <string name="status_masking">خطر انتحال</string>
+    <string name="status_official">رسمي</string>
+    <string name="status_suspicious">مشبوه</string>
+    <string name="status_unknown">غير معروف</string>
+    <string name="spam_score_format">درجة الإزعاج: %1$d/100</string>
+    <string name="masking_score_format">خطر الانتحال: %1$d/100</string>
+
+    <!-- Empty States -->
+    <string name="empty_inbox">لا توجد رسائل عادية بعد. ستظهر الرسائل الآمنة الواردة هنا.</string>
+    <string name="empty_spam">لا توجد رسائل مزعجة محظورة.</string>
+    <string name="empty_masking">لم يتم اكتشاف تنبيهات انتحال SMS.</string>
+    <string name="empty_rules">لا توجد قواعد حظر مضافة. اضغط + للإضافة.</string>
+    <string name="empty_whitelist">القائمة البيضاء فارغة حالياً.</string>
+    <string name="empty_tracker_log">لا يوجد سجل فحص IP حتى الآن.</string>
+
+    <!-- Actions -->
+    <string name="add_rule">إضافة قاعدة</string>
+    <string name="whitelist">القائمة البيضاء</string>
+    <string name="report_spam">الإبلاغ كمزعج</string>
+    <string name="not_spam">ليس مزعجاً</string>
+    <string name="restore">استعادة</string>
+    <string name="delete_permanently">حذف نهائي</string>
+    <string name="block_sender">حظر المرسل</string>
+    <string name="mark_safe">تحديد كآمن</string>
+    <string name="send">إرسال</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="enable">تفعيل</string>
+    <string name="scan_now">فحص الآن</string>
+    <string name="load_demo_data">تحميل رسائل تجريبية</string>
+    <string name="demo_data_loaded">تم تحميل رسائل تجريبية للوارد والمزعج والانتحال.</string>
+
+    <!-- Rule Types & Dialogs -->
+    <string name="block_number">حظر رقم</string>
+    <string name="block_prefix">حظر بادئة</string>
+    <string name="block_keyword">حظر كلمة مفتاحية</string>
+    <string name="block_regex">حظر Regex</string>
+    <string name="whitelist_number">رقم في القائمة البيضاء</string>
+    <string name="whitelist_domain">نطاق بنك رسمي</string>
+    <string name="rule_pattern_hint">النمط (مثال: +9665*, عرض, ^فوز.*)</string>
+    <string name="rule_note_hint">ملاحظة اختيارية</string>
+    <string name="rule_added">تم حفظ القاعدة.</string>
+    <string name="rule_invalid_regex">تعبير نمطي غير صالح.</string>
+    <string name="whitelist_added">تمت الإضافة إلى القائمة البيضاء.</string>
+    <string name="block_unknown_all">حظر جميع الأرقام غير المعروفة</string>
+    <string name="block_unknown_all_desc">وضع صارم: حظر المرسلين غير المسجلين في جهات الاتصال أو القائمة البيضاء.</string>
+
+    <!-- Default Seeded Rules -->
+    <string name="default_rule_promo">عرض</string>
+    <string name="default_rule_lottery">سحب</string>
+    <string name="default_rule_win">فائز</string>
+    <string name="default_rule_fake_otp">تأكيد الرمز</string>
+
+    <!-- Onboarding & Permissions -->
+    <string name="onboarding_title">مرحباً بك في SMSANTISPAMID</string>
+    <string name="onboarding_desc">احمِ صندوق الوارد عبر تصفية البريد المزعج بالذكاء الاصطناعي على الجهاز، وقواعد الحظر، وفحص الروابط المضاد للانتحال محلياً دون إرسال محتوى رسائلك.</string>
+    <string name="set_default_sms">تعيين كتطبيق الرسائل الافتراضي</string>
+    <string name="set_default_sms_desc">مطلوب من أندرويد لاعتراض الرسائل المزعجة وتصفيتها تلقائياً.</string>
+    <string name="default_sms_active">تطبيق الرسائل الافتراضي نشط</string>
+    <string name="grant_permissions">منح أذونات الرسائل والإشعارات</string>
+    <string name="permissions_granted">تم منح الأذونات المطلوبة</string>
+    <string name="permissions_denied_fallback">تم رفض إذن الرسائل. قد لا تعمل بعض ميزات التصفية.</string>
+    <string name="onboarding_ip_tracker_title">تفعيل متتبع IP في الخلفية</string>
+    <string name="onboarding_ip_tracker_desc">يستخرج الروابط المشبوهة من الرسائل ويفحص DNS/IP عبر DoH المشفر وGeoIP المحلي للتحذير من انتحال البنوك. تُستعلم النطاقات فقط وتبقى نصوص الرسائل خاصة.</string>
+    <string name="continue_to_app">متابعة</string>
+    <string name="skip_for_now">استخدام الوضع المحدود</string>
+
+    <!-- Compose SMS -->
+    <string name="recipient_hint">رقم المستلم</string>
+    <string name="message_hint">اكتب رسالة SMS</string>
+    <string name="sms_sent_success">تم إرسال الرسالة وإضافة المستلم للقائمة البيضاء.</string>
+    <string name="sms_send_failed">فشل إرسال الرسالة: %1$s</string>
+    <string name="invalid_recipient">أدخل رقم هاتف صحيحاً.</string>
+
+    <!-- Settings -->
+    <string name="threshold_spam">حد كشف البريد المزعج</string>
+    <string name="threshold_value_format">الحد: %1$d / 100</string>
+    <string name="auto_delete_log">الحذف التلقائي لسجل المزعج</string>
+    <string name="auto_delete_7">7 أيام</string>
+    <string name="auto_delete_30">30 يوماً</string>
+    <string name="auto_delete_90">90 يوماً</string>
+    <string name="auto_delete_never">أبداً</string>
+    <string name="notification_spam">وضع إشعارات البريد المزعج</string>
+    <string name="notif_off">إيقاف</string>
+    <string name="notif_silent">إشعار صامت</string>
+    <string name="notif_normal">إشعار عادي</string>
+    <string name="ip_tracker">متتبع IP في الخلفية</string>
+    <string name="ip_tracker_desc">فحص الروابط داخل الرسائل دورياً لاكتشاف انتحال البنوك.</string>
+    <string name="ip_tracker_enable">تفعيل متتبع IP</string>
+    <string name="ip_tracker_log">سجل استعلامات متتبع IP</string>
+    <string name="ip_tracker_alert">تنبيه رابط مشبوه</string>
+    <string name="scan_interval">فترة الفحص في الخلفية</string>
+    <string name="interval_6h">كل 6 ساعات</string>
+    <string name="interval_12h">كل 12 ساعة</string>
+    <string name="interval_24h">كل 24 ساعة</string>
+    <string name="dns_resolver">خادم DNS</string>
+    <string name="dns_cloudflare">Cloudflare DoH (1.1.1.1)</string>
+    <string name="dns_google">Google DoH (8.8.8.8)</string>
+    <string name="dns_offline">GeoIP والذاكرة المحلية فقط</string>
+    <string name="export_log_csv">تصدير سجل المزعج (CSV)</string>
+    <string name="backup_rules_json">نسخ احتياطي للقواعد (JSON)</string>
+    <string name="export_success">ملف التصدير جاهز للمشاركة.</string>
+    <string name="export_empty">لا توجد بيانات للتصدير.</string>
+    <string name="setup_guide">دليل تعيين تطبيق الرسائل الافتراضي</string>
+    <string name="privacy_policy_body">يعالج SMSANTISPAMID جميع الرسائل وتصنيف الذكاء الاصطناعي وبيانات GeoIP محلياً على جهازك. لا توجد تحليلات أو مزامنة سحابية. عند تفعيل متتبع IP، يتم إرسال أسماء النطاقات فقط عبر DNS-over-HTTPS.</string>
+
+    <!-- Language Screen -->
+    <string name="language_select_title">اختر لغة التطبيق</string>
+    <string name="lang_english">English</string>
+    <string name="lang_indonesian">Bahasa Indonesia</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_malay">Bahasa Melayu</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="language_restart_hint">يتم تحديث اللغة فوراً في كامل التطبيق.</string>
+
+    <!-- IP Tracker & Masking Analysis -->
+    <string name="masking_analysis_title">تحليل انتحال SMS</string>
+    <string name="masking_detected">تم اكتشاف انتحال محتمل لرسالة SMS</string>
+    <string name="card_sender_info">معلومات المرسل</string>
+    <string name="card_urls_found">روابط مشبوهة مكتشفة</string>
+    <string name="card_ip_analysis">تحليل IP و GeoIP</string>
+    <string name="card_detection_reasons">أسباب الاكتشاف</string>
+    <string name="sender_address_label">المرسل: %1$s</string>
+    <string name="timestamp_label">وقت الاستلام: %1$s</string>
+    <string name="suspicious_link_warning">رابط مشبوه: %1$s</string>
+    <string name="sender_ip">عنوان IP: %1$s</string>
+    <string name="sender_region">المنطقة: %1$s</string>
+    <string name="sender_isp">المزود / ASN: %1$s</string>
+    <string name="domain_label">النطاق: %1$s</string>
+    <string name="lookup_source_label">المصدر: %1$s</string>
+    <string name="no_urls_found">لم يتم العثور على روابط في هذه الرسالة.</string>
+    <string name="ip_lookup_pending">بانتظار فحص DNS/GeoIP أو غير موجود في الذاكرة المحلية.</string>
+    <string name="heuristic_disclaimer">ملاحظة: يفحص متتبع IP عناوين الروابط داخل الرسالة وليس عنوان IP لشبكة SS7. هذا فحص استدلالي وليس دليلاً جنائياً.</string>
+    <string name="report_recorded">تم الإبلاغ كمزعج وحظر المرسل.</string>
+    <string name="marked_safe_msg">تمت استعادة الرسالة وتحديد المرسل كآمن.</string>
+
+    <!-- Masking Explainable Reasons -->
+    <string name="reason_impersonates_brand">يدعي المرسل أنه \"%1$s\" ولكن الرقم (%2$s) ليس رقماً مختصراً رسمياً للبنك.</string>
+    <string name="reason_unofficial_domain">يشير الرابط إلى \"%1$s\" بدلاً من النطاق الرسمي (%2$s).</string>
+    <string name="reason_requests_otp_pin">تطلب الرسالة رمز OTP أو PIN أو بيانات سرية.</string>
+    <string name="reason_suspicious_vps_ip">ينتمي عنوان الخادم (%1$s) إلى استضافة/VPS (%2$s، %3$s) وليس لشبكة بنك رسمي.</string>
+    <string name="reason_url_shortener">تستخدم الرسالة مختصر روابط (%1$s) لإخفاء الوجهة الحقيقية.</string>
+
+    <!-- Notifications -->
+    <string name="channel_normal_name">رسائل SMS العادية</string>
+    <string name="channel_spam_name">الرسائل المزعجة المحظورة (صامت)</string>
+    <string name="channel_masking_name">تنبيهات انتحال SMS</string>
+    <string name="notif_spam_blocked_title">تم حظر رسالة مزعجة من %1$s</string>
+    <string name="notif_masking_title">تحذير انتحال SMS: %1$s</string>
+    <string name="notif_masking_body">الرابط المشبوه (%1$s) يشير إلى %2$s. اضغط لعرض التفاصيل.</string>
+    <string name="notif_daily_summary">تم حظر %1$d رسالة مزعجة واكتشاف %2$d خطر انتحال</string>
+    <string name="notif_worker_alert_title">تنبيه متتبع IP في الخلفية</string>
+    <string name="notif_worker_alert_body">تم رصد %1$d نطاق مشبوه يشير إلى خوادم استضافة عالية المخاطر.</string>
+
+    <!-- Misc -->
+    <string name="restored_toast">تمت استعادة الرسالة إلى صندوق الوارد.</string>
+    <string name="deleted_toast">تم حذف الرسالة نهائياً.</string>
+    <string name="blocked_toast">تم حظر المرسل.</string>
+    <string name="filter_reason_rule">محظور بواسطة قاعدة: %1$s</string>
+    <string name="filter_reason_unknown">محظور: مرسل غير معروف</string>
+    <string name="filter_reason_ai">محظور بواسطة الذكاء الاصطناعي المحلي (الدرجة %1$d)</string>
+    <string name="filter_reason_whitelist">مسموح به في القائمة البيضاء</string>
+    <string name="reason_raw_ip_url">يستخدم الرابط عنوان IP مباشراً (%1$s) بدلاً من نطاق رسمي.</string>
+    <string name="reason_punycode_homograph">تم اكتشاف نطاق انتحال Punycode (%1$s).</string>
+    <string name="reason_high_risk_tld">يستخدم النطاق (%1$s) لاحقة عالية الخطورة شائعة في التصيد.</string>
+    <string name="search_hint">ابحث عن المرسل أو النص…</string>
+    <string name="restore_rules_json">استعادة القواعد (JSON)</string>
+    <string name="restore_rules_success">تمت استعادة %1$d قاعدة و %2$d عنصر قائمة بيضاء.</string>
+    <string name="restore_rules_failed">ملف النسخ الاحتياطي JSON غير صالح.</string>
+    <string name="sync_complete">تمت مزامنة الوارد (%1$d رسائل جديدة).</string>
+    <string name="clear_all">مسح الكل</string>
+    <string name="cleared_toast">تم مسح السجل.</string>
+    <string name="copy_otp_format">نسخ الرمز: %1$s</string>
+    <string name="otp_copied_toast">تم نسخ رمز التحقق.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "SMSANTISPAMID",
+  "description": "Privacy-first anti-spam SMS handler with on-device AI detection, background IP tracker, and anti-SMS-masking protection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Identity -->
+    <string name="app_name">SMSANTISPAMID</string>
+    <string name="tagline">Blokir SMS spam. Tenang tanpa gangguan.</string>
+    <string name="version">Versi 1.0 Beta</string>
+    <string name="download_url">https://smsantispamid.web.id</string>
+
+    <!-- Navigation & Tabs -->
+    <string name="tab_inbox">Kotak Masuk</string>
+    <string name="tab_spam">Spam</string>
+    <string name="tab_masking">Masking</string>
+    <string name="tab_rules">Aturan</string>
+    <string name="rules_title">Aturan &amp; Daftar Putih</string>
+    <string name="spam_log">Log Spam</string>
+    <string name="settings">Pengaturan</string>
+    <string name="compose_sms">Pesan Baru</string>
+    <string name="language">Bahasa</string>
+    <string name="about">Tentang</string>
+    <string name="privacy_policy">Kebijakan Privasi</string>
+
+    <!-- Status Banners & Stats -->
+    <string name="stats_summary_format">Hari ini: %1$d diblokir | Minggu: %2$d | Bulan: %3$d</string>
+    <string name="banner_not_default_sms">SMSANTISPAMID belum menjadi aplikasi SMS default. Mode cadangan memiliki pemblokiran terbatas.</string>
+    <string name="banner_set_default_action">Atur Default</string>
+    <string name="banner_masking_warning">Kemungkinan SMS Masking atau Phishing terdeteksi</string>
+    <string name="view_details">Lihat Detail</string>
+    <string name="status_safe">Aman</string>
+    <string name="status_spam">Spam</string>
+    <string name="status_masking">Risiko Masking</string>
+    <string name="status_official">Resmi</string>
+    <string name="status_suspicious">Mencurigakan</string>
+    <string name="status_unknown">Tidak diketahui</string>
+    <string name="spam_score_format">Skor spam: %1$d/100</string>
+    <string name="masking_score_format">Risiko masking: %1$d/100</string>
+
+    <!-- Empty States -->
+    <string name="empty_inbox">Belum ada pesan normal. SMS aman yang masuk akan tampil di sini.</string>
+    <string name="empty_spam">Tidak ada SMS spam yang diblokir.</string>
+    <string name="empty_masking">Tidak ada peringatan SMS masking yang terdeteksi.</string>
+    <string name="empty_rules">Belum ada aturan blokir. Ketuk + untuk menambah aturan.</string>
+    <string name="empty_whitelist">Daftar putih masih kosong.</string>
+    <string name="empty_tracker_log">Belum ada riwayat lookup IP tracker.</string>
+
+    <!-- Actions -->
+    <string name="add_rule">Tambah Aturan</string>
+    <string name="whitelist">Daftar Putih</string>
+    <string name="report_spam">Laporkan Spam</string>
+    <string name="not_spam">Bukan Spam</string>
+    <string name="restore">Pulihkan</string>
+    <string name="delete_permanently">Hapus Permanen</string>
+    <string name="block_sender">Blokir Pengirim</string>
+    <string name="mark_safe">Tandai Aman</string>
+    <string name="send">Kirim</string>
+    <string name="cancel">Batal</string>
+    <string name="save">Simpan</string>
+    <string name="delete">Hapus</string>
+    <string name="enable">Aktifkan</string>
+    <string name="scan_now">Pindai Sekarang</string>
+    <string name="load_demo_data">Muat Pesan Contoh</string>
+    <string name="demo_data_loaded">Contoh pesan kotak masuk, spam, dan masking dimuat.</string>
+
+    <!-- Rule Types & Dialogs -->
+    <string name="block_number">Blokir Nomor</string>
+    <string name="block_prefix">Blokir Prefix</string>
+    <string name="block_keyword">Blokir Kata Kunci</string>
+    <string name="block_regex">Blokir Regex</string>
+    <string name="whitelist_number">Nomor Daftar Putih</string>
+    <string name="whitelist_domain">Domain Resmi Bank</string>
+    <string name="rule_pattern_hint">Pola (mis. +62812*, promo, ^MENANG.*)</string>
+    <string name="rule_note_hint">Catatan opsional</string>
+    <string name="rule_added">Aturan disimpan.</string>
+    <string name="rule_invalid_regex">Pola ekspresi reguler tidak valid.</string>
+    <string name="whitelist_added">Ditambahkan ke daftar putih.</string>
+    <string name="block_unknown_all">Blokir semua nomor tidak dikenal</string>
+    <string name="block_unknown_all_desc">Mode agresif: blokir pengirim yang tidak ada di kontak atau daftar putih.</string>
+
+    <!-- Default Seeded Rules -->
+    <string name="default_rule_promo">promo</string>
+    <string name="default_rule_lottery">undian</string>
+    <string name="default_rule_win">menang</string>
+    <string name="default_rule_fake_otp">verifikasi pin</string>
+
+    <!-- Onboarding & Permissions -->
+    <string name="onboarding_title">Selamat Datang di SMSANTISPAMID</string>
+    <string name="onboarding_desc">Lindungi kotak masuk Anda dengan filter spam AI on-device, aturan blokir manual, dan inspeksi URL anti-masking lokal. Isi SMS tidak pernah dikirim keluar perangkat.</string>
+    <string name="set_default_sms">Jadikan Aplikasi SMS Default</string>
+    <string name="set_default_sms_desc">Diperlukan Android agar aplikasi dapat menyaring dan memblokir SMS spam otomatis.</string>
+    <string name="default_sms_active">Aplikasi SMS Default aktif</string>
+    <string name="grant_permissions">Berikan Izin SMS &amp; Notifikasi</string>
+    <string name="permissions_granted">Izin yang diperlukan telah diberikan</string>
+    <string name="permissions_denied_fallback">Izin SMS ditolak. Beberapa fitur tidak dapat membaca atau memfilter pesan masuk.</string>
+    <string name="onboarding_ip_tracker_title">Aktifkan Background IP Tracker</string>
+    <string name="onboarding_ip_tracker_desc">Mengekstrak URL mencurigakan dari SMS lalu memeriksa DNS/IP via DoH terenkripsi dan GeoIP offline untuk mendeteksi pemalsuan bank. Hanya domain yang dicek; teks SMS dan nomor tetap rahasia.</string>
+    <string name="continue_to_app">Lanjutkan</string>
+    <string name="skip_for_now">Gunakan Mode Terbatas</string>
+
+    <!-- Compose SMS -->
+    <string name="recipient_hint">Nomor tujuan</string>
+    <string name="message_hint">Tulis pesan SMS</string>
+    <string name="sms_sent_success">SMS terkirim dan penerima otomatis masuk daftar putih.</string>
+    <string name="sms_send_failed">Gagal mengirim SMS: %1$s</string>
+    <string name="invalid_recipient">Masukkan nomor telepon tujuan yang valid.</string>
+
+    <!-- Settings -->
+    <string name="threshold_spam">Ambang Batas Spam AI</string>
+    <string name="threshold_value_format">Ambang: %1$d / 100</string>
+    <string name="auto_delete_log">Hapus Otomatis Log Spam</string>
+    <string name="auto_delete_7">7 hari</string>
+    <string name="auto_delete_30">30 hari</string>
+    <string name="auto_delete_90">90 hari</string>
+    <string name="auto_delete_never">Tidak pernah</string>
+    <string name="notification_spam">Mode Notifikasi Spam</string>
+    <string name="notif_off">Mati (Tanpa notifikasi)</string>
+    <string name="notif_silent">Notifikasi senyap</string>
+    <string name="notif_normal">Notifikasi normal</string>
+    <string name="ip_tracker">Background IP Tracker</string>
+    <string name="ip_tracker_desc">Periksa URL di dalam SMS secara berkala untuk mendeteksi masking bank palsu.</string>
+    <string name="ip_tracker_enable">Aktifkan IP Tracker</string>
+    <string name="ip_tracker_log">Riwayat Lookup IP Tracker</string>
+    <string name="ip_tracker_alert">Peringatan Tautan Mencurigakan</string>
+    <string name="scan_interval">Interval Pemindaian Latar Belakang</string>
+    <string name="interval_6h">Setiap 6 jam</string>
+    <string name="interval_12h">Setiap 12 jam</string>
+    <string name="interval_24h">Setiap 24 jam</string>
+    <string name="dns_resolver">Resolver DNS</string>
+    <string name="dns_cloudflare">Cloudflare DoH (1.1.1.1)</string>
+    <string name="dns_google">Google DoH (8.8.8.8)</string>
+    <string name="dns_offline">Hanya GeoIP &amp; Cache Offline</string>
+    <string name="export_log_csv">Ekspor Log Spam (CSV)</string>
+    <string name="backup_rules_json">Cadangkan Aturan (JSON)</string>
+    <string name="export_success">Berkas ekspor siap dibagikan.</string>
+    <string name="export_empty">Belum ada data untuk diekspor.</string>
+    <string name="setup_guide">Panduan Setel SMS Default</string>
+    <string name="privacy_policy_body">SMSANTISPAMID memproses seluruh pesan SMS, klasifikasi AI, dan pencarian GeoIP secara lokal di perangkat Anda. Tidak ada analitik, telemetri, atau sinkronisasi cloud. Saat Background IP Tracker aktif, hanya nama domain yang ditanyakan melalui DNS-over-HTTPS; teks SMS dan nomor telepon tidak pernah dikirim.</string>
+
+    <!-- Language Screen -->
+    <string name="language_select_title">Pilih Bahasa Aplikasi</string>
+    <string name="lang_english">English</string>
+    <string name="lang_indonesian">Bahasa Indonesia</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_malay">Bahasa Melayu</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="language_restart_hint">Bahasa langsung diperbarui di seluruh aplikasi.</string>
+
+    <!-- IP Tracker & Masking Analysis -->
+    <string name="masking_analysis_title">Analisis SMS Masking</string>
+    <string name="masking_detected">Kemungkinan SMS Masking Terdeteksi</string>
+    <string name="card_sender_info">Info Pengirim</string>
+    <string name="card_urls_found">URL Mencurigakan Ditemukan</string>
+    <string name="card_ip_analysis">Analisis IP &amp; GeoIP</string>
+    <string name="card_detection_reasons">Alasan Deteksi (Explainable)</string>
+    <string name="sender_address_label">Pengirim: %1$s</string>
+    <string name="timestamp_label">Diterima: %1$s</string>
+    <string name="suspicious_link_warning">Tautan mencurigakan: %1$s</string>
+    <string name="sender_ip">Alamat IP: %1$s</string>
+    <string name="sender_region">Wilayah: %1$s</string>
+    <string name="sender_isp">ISP / ASN: %1$s</string>
+    <string name="domain_label">Domain: %1$s</string>
+    <string name="lookup_source_label">Sumber: %1$s</string>
+    <string name="no_urls_found">Tidak ada URL yang ditemukan dalam pesan ini.</string>
+    <string name="ip_lookup_pending">Menunggu lookup DNS/GeoIP atau belum ada di cache offline.</string>
+    <string name="heuristic_disclaimer">Catatan: IP Tracker memeriksa IP dari URL di dalam SMS, bukan IP pengirim jaringan SS7. Ini adalah deteksi heuristik, bukan bukti forensik.</string>
+    <string name="report_recorded">Ditandai sebagai spam dan pengirim diblokir.</string>
+    <string name="marked_safe_msg">Pesan dipulihkan dan pengirim ditandai aman.</string>
+
+    <!-- Masking Explainable Reasons -->
+    <string name="reason_impersonates_brand">Pengirim mengaku \"%1$s\" tetapi nomor (%2$s) bukan shortcode resmi bank.</string>
+    <string name="reason_unofficial_domain">URL mengarah ke \"%1$s\" bukan domain resmi (%2$s).</string>
+    <string name="reason_requests_otp_pin">Pesan meminta verifikasi OTP, PIN, atau data sensitif.</string>
+    <string name="reason_suspicious_vps_ip">IP server (%1$s) berasal dari hosting/VPS (%2$s, %3$s), bukan jaringan bank resmi.</string>
+    <string name="reason_url_shortener">Pesan memakai pemendek URL (%1$s) untuk menyembunyikan tujuan asli.</string>
+
+    <!-- Notifications -->
+    <string name="channel_normal_name">SMS Normal</string>
+    <string name="channel_spam_name">Spam Diblokir (Senyap)</string>
+    <string name="channel_masking_name">Peringatan SMS Masking</string>
+    <string name="notif_spam_blocked_title">SMS spam diblokir dari %1$s</string>
+    <string name="notif_masking_title">Peringatan SMS Masking: %1$s</string>
+    <string name="notif_masking_body">Tautan mencurigakan (%1$s) mengarah ke %2$s. Ketuk untuk lihat detail.</string>
+    <string name="notif_daily_summary">%1$d SMS spam diblokir, %2$d risiko masking terdeteksi</string>
+    <string name="notif_worker_alert_title">Peringatan Background IP Tracker</string>
+    <string name="notif_worker_alert_body">%1$d domain SMS mencurigakan terdeteksi mengarah ke IP hosting berisiko.</string>
+
+    <!-- Misc -->
+    <string name="restored_toast">Pesan dipulihkan ke Kotak Masuk.</string>
+    <string name="deleted_toast">Pesan dihapus permanen.</string>
+    <string name="blocked_toast">Pengirim diblokir.</string>
+    <string name="filter_reason_rule">Diblokir oleh aturan manual: %1$s</string>
+    <string name="filter_reason_unknown">Diblokir: pengirim tidak dikenal</string>
+    <string name="filter_reason_ai">Diblokir oleh AI lokal (skor %1$d)</string>
+    <string name="filter_reason_whitelist">Diizinkan oleh daftar putih</string>
+    <string name="reason_raw_ip_url">URL memakai alamat IP mentah (%1$s) bukan domain resmi.</string>
+    <string name="reason_punycode_homograph">Domain tiruan Punycode (%1$s) terdeteksi.</string>
+    <string name="reason_high_risk_tld">Domain (%1$s) memakai TLD berisiko tinggi yang sering dipakai phishing.</string>
+    <string name="search_hint">Cari pengirim atau isi pesan…</string>
+    <string name="restore_rules_json">Pulihkan Aturan (JSON)</string>
+    <string name="restore_rules_success">Berhasil memulihkan %1$d aturan dan %2$d daftar putih.</string>
+    <string name="restore_rules_failed">Berkas cadangan JSON tidak valid.</string>
+    <string name="sync_complete">Kotak masuk disinkronkan (%1$d pesan baru).</string>
+    <string name="clear_all">Hapus Semua</string>
+    <string name="cleared_toast">Riwayat dibersihkan.</string>
+    <string name="copy_otp_format">Salin OTP: %1$s</string>
+    <string name="otp_copied_toast">Kode OTP disalin ke papan klip.</string>
+</resources>

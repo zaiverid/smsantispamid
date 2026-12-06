@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Identity -->
+    <string name="app_name">SMSANTISPAMID</string>
+    <string name="tagline">Block SMS spam. Peace without interruption.</string>
+    <string name="version">Version 1.0 Beta</string>
+    <string name="download_url">https://smsantispamid.web.id</string>
+
+    <!-- Navigation & Tabs -->
+    <string name="tab_inbox">Inbox</string>
+    <string name="tab_spam">Spam</string>
+    <string name="tab_masking">Masking</string>
+    <string name="tab_rules">Rules</string>
+    <string name="rules_title">Rules &amp; Whitelist</string>
+    <string name="spam_log">Spam Log</string>
+    <string name="settings">Settings</string>
+    <string name="compose_sms">New Message</string>
+    <string name="language">Language</string>
+    <string name="about">About</string>
+    <string name="privacy_policy">Privacy Policy</string>
+
+    <!-- Status Banners & Stats -->
+    <string name="stats_summary_format">Today: %1$d blocked | Week: %2$d | Month: %3$d</string>
+    <string name="banner_not_default_sms">SMSANTISPAMID is not set as your default SMS app. Fallback filter mode has limited blocking.</string>
+    <string name="banner_set_default_action">Set Default</string>
+    <string name="banner_masking_warning">Possible SMS Masking or Phishing detected</string>
+    <string name="view_details">View Details</string>
+    <string name="status_safe">Safe</string>
+    <string name="status_spam">Spam</string>
+    <string name="status_masking">Masking Risk</string>
+    <string name="status_official">Official</string>
+    <string name="status_suspicious">Suspicious</string>
+    <string name="status_unknown">Unknown</string>
+    <string name="spam_score_format">Spam score: %1$d/100</string>
+    <string name="masking_score_format">Masking risk: %1$d/100</string>
+
+    <!-- Empty States -->
+    <string name="empty_inbox">No normal messages yet. Incoming safe SMS will appear here.</string>
+    <string name="empty_spam">No blocked spam messages.</string>
+    <string name="empty_masking">No SMS masking alerts detected.</string>
+    <string name="empty_rules">No blocking rules configured. Tap + to add a rule.</string>
+    <string name="empty_whitelist">No whitelisted entries yet.</string>
+    <string name="empty_tracker_log">No IP tracker lookups recorded yet.</string>
+
+    <!-- Actions -->
+    <string name="add_rule">Add Rule</string>
+    <string name="whitelist">Whitelist</string>
+    <string name="report_spam">Report Spam</string>
+    <string name="not_spam">Not Spam</string>
+    <string name="restore">Restore</string>
+    <string name="delete_permanently">Delete Permanently</string>
+    <string name="block_sender">Block Sender</string>
+    <string name="mark_safe">Mark Safe</string>
+    <string name="send">Send</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="enable">Enable</string>
+    <string name="scan_now">Scan Now</string>
+    <string name="load_demo_data">Load Sample Messages</string>
+    <string name="demo_data_loaded">Sample inbox, spam, and masking test messages loaded.</string>
+
+    <!-- Rule Types & Dialogs -->
+    <string name="block_number">Block Number</string>
+    <string name="block_prefix">Block Prefix</string>
+    <string name="block_keyword">Block Keyword</string>
+    <string name="block_regex">Block Regex</string>
+    <string name="whitelist_number">Whitelist Number</string>
+    <string name="whitelist_domain">Whitelist Bank Domain</string>
+    <string name="rule_pattern_hint">Pattern (e.g. +62812*, promo, ^WIN.*)</string>
+    <string name="rule_note_hint">Optional note</string>
+    <string name="rule_added">Rule saved.</string>
+    <string name="rule_invalid_regex">Invalid regular expression pattern.</string>
+    <string name="whitelist_added">Added to whitelist.</string>
+    <string name="block_unknown_all">Block all unknown numbers</string>
+    <string name="block_unknown_all_desc">Aggressive mode: block senders not in contacts or whitelist.</string>
+
+    <!-- Default Seeded Rules -->
+    <string name="default_rule_promo">promo</string>
+    <string name="default_rule_lottery">lottery</string>
+    <string name="default_rule_win">winner</string>
+    <string name="default_rule_fake_otp">verify pin</string>
+
+    <!-- Onboarding & Permissions -->
+    <string name="onboarding_title">Welcome to SMSANTISPAMID</string>
+    <string name="onboarding_desc">Protect your inbox with on-device AI spam filtering, custom blocking rules, and local anti-masking URL inspection. No SMS content ever leaves your device.</string>
+    <string name="set_default_sms">Set as Default SMS App</string>
+    <string name="set_default_sms_desc">Required by Android to intercept, filter, and remove spam SMS automatically.</string>
+    <string name="default_sms_active">Default SMS App active</string>
+    <string name="grant_permissions">Grant SMS &amp; Notification Permissions</string>
+    <string name="permissions_granted">Required permissions granted</string>
+    <string name="permissions_denied_fallback">SMS permission denied. Some features cannot read or filter incoming messages.</string>
+    <string name="onboarding_ip_tracker_title">Enable Background IP Tracker</string>
+    <string name="onboarding_ip_tracker_desc">Extracts suspicious URLs from SMS and checks their DNS/IP via encrypted DoH and offline GeoIP to warn about bank spoofing. Only domains are queried; SMS text and numbers stay private.</string>
+    <string name="continue_to_app">Continue</string>
+    <string name="skip_for_now">Use Limited Fallback Mode</string>
+
+    <!-- Compose SMS -->
+    <string name="recipient_hint">Recipient phone number</string>
+    <string name="message_hint">Write SMS message</string>
+    <string name="sms_sent_success">SMS sent and sender auto-whitelisted.</string>
+    <string name="sms_send_failed">Failed to send SMS: %1$s</string>
+    <string name="invalid_recipient">Enter a valid recipient phone number.</string>
+
+    <!-- Settings -->
+    <string name="threshold_spam">AI Spam Threshold</string>
+    <string name="threshold_value_format">Threshold: %1$d / 100</string>
+    <string name="auto_delete_log">Auto-Delete Spam Log</string>
+    <string name="auto_delete_7">7 days</string>
+    <string name="auto_delete_30">30 days</string>
+    <string name="auto_delete_90">90 days</string>
+    <string name="auto_delete_never">Never</string>
+    <string name="notification_spam">Spam Notification Mode</string>
+    <string name="notif_off">Off (No notification)</string>
+    <string name="notif_silent">Silent notification</string>
+    <string name="notif_normal">Normal notification</string>
+    <string name="ip_tracker">Background IP Tracker</string>
+    <string name="ip_tracker_desc">Periodically inspect URLs inside SMS to detect fake bank masking.</string>
+    <string name="ip_tracker_enable">Enable IP Tracker</string>
+    <string name="ip_tracker_log">IP Tracker Lookup History</string>
+    <string name="ip_tracker_alert">Suspicious Link Alert</string>
+    <string name="scan_interval">Background Scan Interval</string>
+    <string name="interval_6h">Every 6 hours</string>
+    <string name="interval_12h">Every 12 hours</string>
+    <string name="interval_24h">Every 24 hours</string>
+    <string name="dns_resolver">DNS Resolver</string>
+    <string name="dns_cloudflare">Cloudflare DoH (1.1.1.1)</string>
+    <string name="dns_google">Google DoH (8.8.8.8)</string>
+    <string name="dns_offline">Offline GeoIP &amp; Cache Only</string>
+    <string name="export_log_csv">Export Spam Log (CSV)</string>
+    <string name="backup_rules_json">Backup Rules (JSON)</string>
+    <string name="export_success">Export ready to share.</string>
+    <string name="export_empty">Nothing to export yet.</string>
+    <string name="setup_guide">Default SMS Setup Guide</string>
+    <string name="privacy_policy_body">SMSANTISPAMID processes all SMS messages, AI classification, and GeoIP lookups locally on your device. No analytics, telemetry, or cloud sync exists. When Background IP Tracker is enabled, only extracted domain names are queried via DNS-over-HTTPS; SMS text and phone numbers are never transmitted.</string>
+
+    <!-- Language Screen -->
+    <string name="language_select_title">Select Application Language</string>
+    <string name="lang_english">English</string>
+    <string name="lang_indonesian">Bahasa Indonesia</string>
+    <string name="lang_russian">Русский</string>
+    <string name="lang_malay">Bahasa Melayu</string>
+    <string name="lang_arabic">العربية</string>
+    <string name="language_restart_hint">Language updates immediately across the entire app.</string>
+
+    <!-- IP Tracker & Masking Analysis -->
+    <string name="masking_analysis_title">SMS Masking Analysis</string>
+    <string name="masking_detected">Possible SMS Masking Detected</string>
+    <string name="card_sender_info">Sender Information</string>
+    <string name="card_urls_found">Suspicious URLs Found</string>
+    <string name="card_ip_analysis">IP &amp; GeoIP Analysis</string>
+    <string name="card_detection_reasons">Detection Reasons (Explainable)</string>
+    <string name="sender_address_label">Sender: %1$s</string>
+    <string name="timestamp_label">Received: %1$s</string>
+    <string name="suspicious_link_warning">Suspicious link: %1$s</string>
+    <string name="sender_ip">IP Address: %1$s</string>
+    <string name="sender_region">Region: %1$s</string>
+    <string name="sender_isp">ISP / ASN: %1$s</string>
+    <string name="domain_label">Domain: %1$s</string>
+    <string name="lookup_source_label">Source: %1$s</string>
+    <string name="no_urls_found">No URLs extracted from this message.</string>
+    <string name="ip_lookup_pending">Pending DNS/GeoIP lookup or offline cache miss.</string>
+    <string name="heuristic_disclaimer">Note: IP Tracker inspects URLs inside SMS, not carrier SS7 sender IPs. This is a heuristic check, not forensic proof.</string>
+    <string name="report_recorded">Marked as reported spam and sender blocked.</string>
+    <string name="marked_safe_msg">Message restored and sender marked safe.</string>
+
+    <!-- Masking Explainable Reasons -->
+    <string name="reason_impersonates_brand">Sender claims to be \"%1$s\" but number (%2$s) is not an official bank shortcode.</string>
+    <string name="reason_unofficial_domain">URL points to \"%1$s\" instead of official domain (%2$s).</string>
+    <string name="reason_requests_otp_pin">Message requests sensitive OTP, PIN, or credential verification.</string>
+    <string name="reason_suspicious_vps_ip">Resolved server IP (%1$s) belongs to hosting/VPS (%2$s, %3$s), not an official bank network.</string>
+    <string name="reason_url_shortener">Message uses URL shortener (%1$s) to hide final destination.</string>
+
+    <!-- Notifications -->
+    <string name="channel_normal_name">Normal SMS</string>
+    <string name="channel_spam_name">Blocked Spam (Silent)</string>
+    <string name="channel_masking_name">SMS Masking Alerts</string>
+    <string name="notif_spam_blocked_title">Spam SMS blocked from %1$s</string>
+    <string name="notif_masking_title">SMS Masking Warning: %1$s</string>
+    <string name="notif_masking_body">Suspicious link (%1$s) resolved to %2$s. Tap to inspect details.</string>
+    <string name="notif_daily_summary">%1$d spam SMS blocked, %2$d masking risks detected</string>
+    <string name="notif_worker_alert_title">Background IP Tracker Alert</string>
+    <string name="notif_worker_alert_body">%1$d suspicious SMS domain(s) resolved to high-risk hosting IPs.</string>
+
+    <!-- Misc -->
+    <string name="restored_toast">Message restored to Inbox.</string>
+    <string name="deleted_toast">Message permanently deleted.</string>
+    <string name="blocked_toast">Sender blocked.</string>
+    <string name="filter_reason_rule">Blocked by manual rule: %1$s</string>
+    <string name="filter_reason_unknown">Blocked: unknown sender</string>
+    <string name="filter_reason_ai">Blocked by on-device AI (score %1$d)</string>
+    <string name="filter_reason_whitelist">Allowed by whitelist</string>
+    <string name="reason_raw_ip_url">URL uses raw IP address (%1$s) instead of an official domain.</string>
+    <string name="reason_punycode_homograph">Lookalike Punycode domain (%1$s) detected.</string>
+    <string name="reason_high_risk_tld">Domain (%1$s) uses a high-risk TLD commonly abused for phishing.</string>
+    <string name="search_hint">Search sender or message…</string>
+    <string name="restore_rules_json">Restore Rules (JSON)</string>
+    <string name="restore_rules_success">Restored %1$d rules and %2$d whitelist entries.</string>
+    <string name="restore_rules_failed">Invalid rules backup JSON file.</string>
+    <string name="sync_complete">Inbox synced (%1$d new messages).</string>
+    <string name="clear_all">Clear All</string>
+    <string name="cleared_toast">History cleared.</string>
+    <string name="copy_otp_format">Copy OTP: %1$s</string>
+    <string name="otp_copied_toast">OTP copied to clipboard.</string>
+</resources>

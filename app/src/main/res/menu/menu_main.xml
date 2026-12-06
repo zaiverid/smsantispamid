@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_rules"
+        android:icon="@drawable/ic_rules"
+        android:title="@string/tab_rules"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_spam_log"
+        android:icon="@drawable/ic_history"
+        android:title="@string/spam_log"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_settings"
+        android:icon="@drawable/ic_settings"
+        android:title="@string/settings"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/action_load_demo"
+        android:title="@string/load_demo_data"
+        app:showAsAction="never" />
+</menu>

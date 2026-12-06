@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_white">#FFFFFFFF</color>
+    <color name="surface_card">#FFF5F5F5</color>
+    <color name="surface_divider">#FFE0E0E0</color>
+    <color name="accent_blue">#FF1976D2</color>
+    <color name="accent_blue_dark">#FF1565C0</color>
+    <color name="accent_blue_tint">#FFE3F2FD</color>
+    <color name="spam_red">#FFD32F2F</color>
+    <color name="spam_red_tint">#FFFFEBEE</color>
+    <color name="safe_green">#FF388E3C</color>
+    <color name="safe_green_tint">#FFE8F5E9</color>
+    <color name="masking_orange">#FFF57C00</color>
+    <color name="masking_orange_tint">#FFFFF3E0</color>
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF616161</color>
+    <color name="text_muted">#FF757575</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
